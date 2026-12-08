@@ -1,5 +1,7 @@
 # Mars Lander Simulator
 
+**English** | [Русский](README.ru.md)
+
 A 2D rigid-body model of a Mars landing module with spring-damper landing legs, a parachute
 deployment sequence and PID autopilot, plus a procedural lunar terrain generator kept in the same
 repository.
